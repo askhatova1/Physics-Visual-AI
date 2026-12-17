@@ -1,14 +1,73 @@
+
 import streamlit as st
 import numpy as np
 import plotly.graph_objects as go
 import streamlit.components.v1 as components
 import time
-import time
+
 st.set_page_config(
     page_title="Physics Visual AI",
     page_icon="⚛️",
     layout="wide"
 )
+
+st.markdown("""
+<style>
+/* Негізгі фон */
+.stApp {
+    background: linear-gradient(135deg, #071426 0%, #0b1d35 55%, #10102b 100%);
+    color: #e8f4ff;
+}
+
+/* Басты тақырып */
+h1 {
+    color: #35e0ff !important;
+    text-shadow: 0 0 12px rgba(53, 224, 255, 0.55);
+    font-weight: 800 !important;
+}
+
+/* Қосымша тақырыптар */
+h2, h3 {
+    color: #a78bfa !important;
+}
+
+/* Бүйірлік панель */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #08182b, #11152f);
+    border-right: 1px solid #174b70;
+}
+
+/* Слайдер */
+.stSlider [data-baseweb="slider"] div[role="slider"] {
+    background-color: #35e0ff;
+    border-color: #35e0ff;
+}
+
+/* Таңдау мәзірі */
+[data-baseweb="select"] > div {
+    background-color: #122943;
+    border: 1px solid #246080;
+    color: white;
+}
+
+/* Батырмалар */
+.stButton > button {
+    background: linear-gradient(90deg, #087eaa, #6546c5);
+    color: white;
+    border: 1px solid #35e0ff;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* Ақпараттық блоктар */
+[data-testid="stMetric"] {
+    background: rgba(20, 49, 76, 0.65);
+    border: 1px solid #245477;
+    padding: 14px;
+    border-radius: 12px;
+}
+</style>
+""", unsafe_allow_html=True)
 
 st.title("⚛️ Physics Visual AI")
 st.subheader("Қазақ тіліндегі интеллектуалды физика көмекшісі")
@@ -19,6 +78,7 @@ section = st.sidebar.radio(
     "Бөлімді таңдаңыз:",
     ["Механика", "Электр және магнетизм", "Атомдық физика"]
 )
+
 
 if section == "Механика":
     st.header("⚙️ Механика")
