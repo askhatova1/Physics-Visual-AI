@@ -11,61 +11,108 @@ st.set_page_config(
     layout="wide"
 )
 
+
 st.markdown("""
 <style>
+
 /* Негізгі фон */
 .stApp {
-    background: linear-gradient(135deg, #071426 0%, #0b1d35 55%, #10102b 100%);
-    color: #e8f4ff;
+    background: #F4F6F9;
+    color: #263445;
 }
 
-/* Басты тақырып */
+/* Негізгі тақырып */
 h1 {
-    color: #35e0ff !important;
-    text-shadow: 0 0 12px rgba(53, 224, 255, 0.55);
-    font-weight: 800 !important;
+    color: #203B59 !important;
+    font-weight: 750 !important;
+    letter-spacing: -0.5px;
 }
 
 /* Қосымша тақырыптар */
 h2, h3 {
-    color: #a78bfa !important;
+    color: #315B83 !important;
+    font-weight: 650 !important;
+}
+
+/* Негізгі мәтін */
+p, label {
+    color: #435365;
 }
 
 /* Бүйірлік панель */
 [data-testid="stSidebar"] {
-    background: linear-gradient(180deg, #08182b, #11152f);
-    border-right: 1px solid #174b70;
+    background: #FFFFFF;
+    border-right: 1px solid #E0E6ED;
 }
 
-/* Слайдер */
-.stSlider [data-baseweb="slider"] div[role="slider"] {
-    background-color: #35e0ff;
-    border-color: #35e0ff;
+/* Бүйірлік панель тақырыптары */
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2 {
+    color: #203B59 !important;
 }
 
 /* Таңдау мәзірі */
 [data-baseweb="select"] > div {
-    background-color: #122943;
-    border: 1px solid #246080;
-    color: white;
+    background: #FFFFFF;
+    border: 1px solid #D5DEE8;
+    border-radius: 8px;
+    color: #263445;
+}
+
+/* Слайдер */
+.stSlider [data-baseweb="slider"] div[role="slider"] {
+    background: #3978B8;
+    border-color: #3978B8;
 }
 
 /* Батырмалар */
 .stButton > button {
-    background: linear-gradient(90deg, #087eaa, #6546c5);
-    color: white;
-    border: 1px solid #35e0ff;
-    border-radius: 10px;
+    background: #3978B8;
+    color: #FFFFFF !important;
+    border: 1px solid #3978B8;
+    border-radius: 8px;
     font-weight: 600;
+    transition: 0.2s ease;
 }
 
-/* Ақпараттық блоктар */
-[data-testid="stMetric"] {
-    background: rgba(20, 49, 76, 0.65);
-    border: 1px solid #245477;
-    padding: 14px;
-    border-radius: 12px;
+.stButton > button:hover {
+    background: #2E639A;
+    border-color: #2E639A;
+    color: #FFFFFF !important;
 }
+
+/* Көрсеткіштер */
+[data-testid="stMetric"] {
+    background: #FFFFFF;
+    border: 1px solid #E0E6ED;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Көрсеткіш мәндері */
+[data-testid="stMetricValue"] {
+    color: #315B83;
+}
+
+/* Бөлгіш сызықтар */
+hr {
+    border-color: #E0E6ED;
+}
+
+/* Енгізу өрістері */
+[data-baseweb="input"] > div,
+[data-baseweb="textarea"] {
+    background: #FFFFFF;
+    border-color: #D5DEE8;
+    color: #263445;
+}
+
+/* Негізгі контент аралығы */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
 </style>
 """, unsafe_allow_html=True)
 
